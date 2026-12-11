@@ -1,0 +1,36 @@
+{
+  "name": "LifeXP",
+  "identifier": "com.tarik.lifexp.source",
+  "subtitle": "Wochenplan, Projekte und Fortschritt",
+  "website": "https://github.com/tariktech7/LifeXP",
+  "iconURL": "https://raw.githubusercontent.com/tariktech7/LifeXP/main/icon.png",
+  "tintColor": "#4FB18A",
+  "apps": [
+    {
+      "name": "LifeXP",
+      "bundleIdentifier": "com.tarik.lifexp",
+      "developerName": "LifeXP",
+      "subtitle": "Dein Alltag als RPG",
+      "localizedDescription": "Plane Aufgaben an deinen eigenen Wochentagen und halte fest, was du geschafft hast. Sammle XP für deine Skills, wähle deine Figur und sieh im Wochenrückblick, wie viel Zeit du in deine Projekte gesteckt hast. LifeXP speichert deinen Spielstand lokal.",
+      "iconURL": "https://raw.githubusercontent.com/tariktech7/LifeXP/main/icon.png",
+      "tintColor": "#4FB18A",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "5",
+          "date": "2026-12-11",
+          "localizedDescription": "Eigener Wochenplan, neue Ersteinrichtung, direkt Aufgaben erfassen, Projektzeiten im Wochenrückblick, frei planbare Erinnerungen und Nova als zweite animierte Figur.",
+          "downloadURL": "https://github.com/tariktech7/LifeXP/releases/download/v1.0.0/LifeXP-1.0.0.ipa",
+          "size": 3266528,
+          "minOSVersion": "17.0",
+          "sha256": "096f2425b12a8ebb5334e4ca5d8d72aeaae1b1576f1c43280e521b00361cb368"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
