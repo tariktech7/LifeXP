@@ -16,6 +16,16 @@
       "tintColor": "#4FB18A",
       "versions": [
         {
+          "version": "1.2.0",
+          "buildVersion": "12",
+          "date": "2026-12-18",
+          "localizedDescription": "Neu sortierter Alltag mit Heute, Plan, Fortschritt und Profil. Freiwillige Etappen, geführter Einstieg, Figurenstudio für Atlas und Nova und klarere Sicherungsprüfung.",
+          "downloadURL": "https://github.com/tariktech7/LifeXP/releases/download/v1.2.0/LifeXP-1.2.0.ipa",
+          "size": 4538277,
+          "minOSVersion": "17.0",
+          "sha256": "5bac68202fe2b3edcf3473b38662e45650ce725e0b017355b8ef18077422cb90"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "7",
           "date": "2026-12-12",
